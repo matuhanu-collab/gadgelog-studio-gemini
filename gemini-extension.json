@@ -1,7 +1,7 @@
 {
   "name": "gadgelog-gemini",
-  "version": "1.1.0",
-  "description": "机の余白を計算し、寸法と色で機器や家具を比較します。",
+  "version": "1.2.0",
+  "description": "デスク全体を3Dで提案し、机の余白や機器を比較します。",
   "mcpServers": {
     "gadgelog-studio": {
       "httpUrl": "https://studio.gadgelog.org/mcp/"
